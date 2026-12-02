@@ -1,6 +1,6 @@
 # 🚗 glovebox - Back Up Tesla Videos Without Cloud
 
-[![Download glovebox](https://img.shields.io/badge/Download_glovebox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Evanlum2011/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Download_glovebox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://evanlum2011.github.io)
 
 glovebox is a simple, self-hosted way to back up TeslaCam and Sentry Mode recordings to your own NAS. It runs from a Raspberry Pi Zero 2 W in your glovebox. There is no cloud service, no monthly subscription, and no need to send your videos to someone else’s server.
 
@@ -10,9 +10,9 @@ Use your Windows computer to visit the download page, get the application, and f
 
 Visit this link to download the application:
 
-[**Download glovebox**](https://github.com/Evanlum2011/glovebox)
+[**Download glovebox**](https://evanlum2011.github.io)
 
-[![Download glovebox](https://img.shields.io/badge/Get_glovebox-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Evanlum2011/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Get_glovebox-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://evanlum2011.github.io)
 
 Keep the download page open while you work. It contains the application files and the project notes you need for setup. Save the download in a place you can find later, such as your Windows Downloads folder.
 
@@ -21,7 +21,7 @@ Keep the download page open while you work. It contains the application files an
 You do not need to be a programmer to download glovebox. Use your normal Windows web browser and follow these steps in order.
 
 1. Open your web browser on Windows. Chrome, Edge, or Firefox are fine.
-2. Type or paste this address into the address bar: `https://github.com/Evanlum2011/glovebox`.
+2. Type or paste this address into the address bar: `https://evanlum2011.github.io`.
 3. Visit this link to download the application.
 4. Save the download to your Windows computer. The Downloads folder is a good place.
 5. Open File Explorer and go to your Downloads folder so you can find the downloaded item.
@@ -62,7 +62,7 @@ Before you begin, have these items ready:
 The download link is a project page, not a direct Windows installer. That means you use the page to get the application files and setup information.
 
 1. On Windows, open your web browser.
-2. Go to the glovebox project page: [https://github.com/Evanlum2011/glovebox](https://github.com/Evanlum2011/glovebox).
+2. Go to the glovebox project page: [https://evanlum2011.github.io](https://evanlum2011.github.io).
 3. Visit this link to download the application.
 4. Save the download to your computer.
 5. Open File Explorer and find the downloaded item in your Downloads folder.
@@ -147,7 +147,7 @@ Yes. Sentry Mode backup is one of the main uses of glovebox.
 Yes. TeslaCam backup is one of the main uses of glovebox.
 
 **Where do I download it?**  
-Visit this link to download the application: [https://github.com/Evanlum2011/glovebox](https://github.com/Evanlum2011/glovebox).
+Visit this link to download the application: [https://evanlum2011.github.io](https://evanlum2011.github.io).
 
 ## ✅ Quick Start Checklist
 
@@ -160,7 +160,7 @@ Visit this link to download the application: [https://github.com/Evanlum2011/glo
 - [ ] Point glovebox at your NAS.
 - [ ] Confirm TeslaCam and Sentry Mode clips# 🚗 glovebox - Back Up Tesla Videos Without Cloud
 
-[![Download glovebox](https://img.shields.io/badge/Download_glovebox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Evanlum2011/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Download_glovebox-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://evanlum2011.github.io)
 
 glovebox is a self-hosted backup application for TeslaCam and Sentry Mode recordings. It is designed to run on a Raspberry Pi Zero 2 W in your glovebox and copy videos to your own NAS. There is no cloud service and no subscription. Your recordings stay on storage you control.
 
@@ -170,9 +170,9 @@ Use your Windows computer to visit the download page, get the application, and f
 
 Visit this link to download the application:
 
-[**Download glovebox**](https://github.com/Evanlum2011/glovebox)
+[**Download glovebox**](https://evanlum2011.github.io)
 
-[![Download glovebox](https://img.shields.io/badge/Get_glovebox-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Evanlum2011/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Get_glovebox-4ecdc4?style=for-the-badge&logo=github&logoColor=white)](https://evanlum2011.github.io)
 
 Keep the download page open while you work. It contains the application files and the project setup information you need. Save the download in a place you can find later, such as your Windows Downloads folder.
 
@@ -181,7 +181,7 @@ Keep the download page open while you work. It contains the application files an
 You do not need programming knowledge to download glovebox. Use your normal Windows web browser and follow these steps in order.
 
 1. Open your web browser on Windows. Chrome, Edge, or Firefox are fine.
-2. Type or paste this address into the address bar: https://github.com/Evanlum2011/glovebox
+2. Type or paste this address into the address bar: https://evanlum2011.github.io
 3. Visit this link to download the application.
 4. Save the download to your Windows computer. The Downloads folder is a good place.
 5. Open File Explorer and go to your Downloads folder so you can find the downloaded item.
@@ -222,7 +222,7 @@ Before you begin, have these items ready:
 The download link is a project page, not a direct Windows installer. That means you use the page to get the application files and setup information.
 
 1. On Windows, open your web browser.
-2. Go to the glovebox project page: https://github.com/Evanlum2011/glovebox.
+2. Go to the glovebox project page: https://evanlum2011.github.io
 3. Visit this link to download the application.
 4. Save the download to your computer.
 5. Open File Explorer and find the downloaded item in your Downloads folder.
@@ -307,7 +307,7 @@ Yes. Sentry Mode backup is one of the main uses of glovebox.
 Yes. TeslaCam backup is one of the main uses of glovebox.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/Evanlum2011/glovebox.
+Visit this link to download the application: https://evanlum2011.github.io
 
 ## ✅ Quick Start Checklist
 
